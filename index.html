@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Webデザイン・Web制作ポートフォリオ。企画、デザイン、コーディングによる制作実績をご紹介します。">
+  <title>Portfolio | Web Design & Creative Works</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="トップへ">M<span>.</span> PORTFOLIO</a>
+    <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav">
+      <a href="#works">WORKS</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-noise"></div>
+      <div class="hero-inner">
+        <p class="eyebrow"><span class="eyebrow-line"></span> WEB DESIGN / CREATIVE PORTFOLIO</p>
+        <h1>Ideas into<br><em>Experiences.</em></h1>
+        <p class="hero-ja">想いを、伝わるデザインに。</p>
+        <p class="hero-desc">さまざまな業種・世界観をテーマに制作した<br class="sp">Webサイトのポートフォリオです。</p>
+        <a class="scroll-cue" href="#works"><span>SCROLL TO EXPLORE</span><i></i></a>
+      </div>
+      <div class="hero-side-note">SELECTED WORKS — 2026</div>
+      <div class="hero-shape shape-one"></div>
+      <div class="hero-shape shape-two"></div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-kicker">01 / ABOUT</div>
+      <div class="intro-content">
+        <h2>Design with<br><span>purpose & feeling.</span></h2>
+        <div class="intro-copy">
+          <p>見る人の心に残り、目的につながるWebサイトを目指して。</p>
+          <p>ブランドやサービスごとの個性を大切にしながら、コンセプト設計・ビジュアル表現・使いやすさを意識して制作しています。ジャンルごとに異なる世界観を、デザインとコードで形にしました。</p>
+        </div>
+      </div>
+      <div class="about-tags"><span>WEB DESIGN</span><span>UI / UX</span><span>CODING</span><span>CREATIVE
+          DIRECTION</span></div>
+    </section>
+
+    <section class="works section-wrap" id="works">
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker">02 / SELECTED WORKS</div>
+          <h2>制作実績<span>。</span></h2>
+        </div>
+        <p>ジャンルを越えて、さまざまな<br>表現にチャレンジしています。</p>
+      </div>
+      <div class="filters" role="group" aria-label="作品カテゴリー">
+        <button class="filter active" data-filter="all">ALL <small>13</small></button>
+        <button class="filter" data-filter="brand">BRAND</button>
+        <button class="filter" data-filter="service">SERVICE</button>
+        <button class="filter" data-filter="food">FOOD</button>
+        <button class="filter" data-filter="culture">CULTURE</button>
+      </div>
+      <div class="work-grid">
+        <article class="work-card" data-category="service" style="--accent:#d7a9c6;--bg:#241b2b">
+          <a href="https://asosupa-lovers.onrender.com" target="_blank" rel="noopener">
+            <div class="work-visual visual-asosupa"><span class="visual-label">ASOSUPA<br>LOVERS</span><span
+                class="visual-orbit"></span><span class="visual-caption">ACTIVE / COMMUNITY</span></div>
+            <div class="work-info">
+              <div><span class="work-type">SERVICE SITE</span>
+                <h3>ASOSUPA-LOVERS</h3>
+              </div><span class="arrow">↗</span>
+            </div>
+          </a>
+        </article>
+        <article class="work-card" data-category="service" style="--accent:#a5e5c8;--bg:#122b2c">
+          <a href="https://playshift-n0pa.onrender.com" target="_blank" rel="noopener">
+            <div class="work-visual visual-play"><span class="visual-label">PLAY<br>SHIFT<span>.</span></span><span
+                class="visual-block"></span><span class="visual-caption">PLAY YOUR WAY</span></div>
+            <div class="work-info">
+              <div><span class="work-type">SERVICE / ENTERTAINMENT</span>
+                <h3>PLAYSHIFT</h3>
+              </div><span class="arrow">↗</span>
+            </div>
+          </a>
+        </article>
+        <article class="work-card" data-category="culture" style="--accent:#c9e2a5;--bg:#1c3024">
+          <a href="https://mori-zoo.onrender.com" target="_blank" rel="noopener">
+            <div class="work-visual visual-zoo"><span class="visual-label">MORI<br>ZOO</span><span
+                class="leaf leaf-a"></span><span class="leaf leaf-b"></span><span class="visual-caption">DISCOVER THE
+                WILD</span></div>
+            <div class="work-info">
+              <div><span class="work-type">CULTURE / FACILITY</span>
+                <h3>Mori-Zoo</h3>
+              </div><span class="arrow">↗</span>
+            </div>
+          </a>
+        </article>
+        <article class="work-card" data-category="culture" style="--accent:#f5b4a2;--bg:#34233b">
+          <a href="https://wind-and-design-festival.onrender.com" target="_blank" rel="noopener">
+            <div class="work-visual visual-festival"><span class="visual-label">WIND &<br>DESIGN</span><span
+                class="sun"></span><span class="visual-caption">MUSIC × DESIGN FESTIVAL</span></div>
+            <div class="work-info">
+              <div><span class="work-type">EVENT / CULTURE</span>
+                <h3>wind-and-design-festival</h3>
+              </div><span class="arrow">↗</span>
+            </div>
+          </a>
+        </article>
+        <article class="work-card" data-category="brand" style="--accent:#d6c3ff;--bg:#241c3b">
+          <a href="https://c-bloom.onrender.com" target="_blank" rel="noopener">
+            <div class="work-visual visual-cbloom"><span class="visual-label">C-Bloom</span><span
+                class="bloom-circle"></span><span class="visual-caption">A NEW DAILY RITUAL</span></div>
+            <div class="work-info">
+              <div><span class="work-type">BRAND / PRODUCT</span>
+                <h3>C-Bloom</h3>
+              </div><span class="arrow">↗</span>
+            </div>
+          </a>
+        </article>
+        <article class="work-card" data-category="culture" style="--accent:#b98b91;--bg:#1d1718">
+          <a href="https://the-last-myth.onrender.com" target="_blank" rel="noopener">
+            <div class="work-visual visual-myth"><span class="visual-label">THE LAST<br>MYTH</span><span
+                class="myth-ring"></span><span class="visual-caption">A DARK FANTASY STORY</span></div>
+            <div class="work-info">
+              <div><span class="work-type">CONCEPT / STORY</span>
+                <h3>THE-LAST-MYTH</h3>
+              </div><span class="arrow">↗</span>
+            </div>
+          </a>
+        </article>
+        <article class="work-card" data-category="service" style="--accent:#8de0ef;--bg:#101f35">
+          <a href="https://cyber-guard-l6yt.onrender.com" target="_blank" rel="noopener">
+            <div class="work-visual visual-cyber"><span class="visual-label">CYBER<br>GUARD</span><span
+                class="cyber-grid"></span><span class="visual-caption">SECURE YOUR DIGITAL LIFE</span></div>
+            <div class="work-info">
+              <div><span class="work-type">SERVICE / CORPORATE</span>
+                <h3>CYBER-GUARD</h3>
+              </div><span class="arrow">↗</span>
+            </div>
+          </a>
+        </article>
+        <article class="work-card" data-category="service" style="--accent:#f0b8d2;--bg:#382735">
+          <a href="https://sakura-dental-clinic.onrender.com" target="_blank" rel="noopener">
+            <div class="work-visual visual-dental"><span class="visual-label">SAKURA<br>DENTAL</span><span
+                class="dental-cross">＋</span><span class="visual-caption">SMILE & WELLNESS</span></div>
+            <div class="work-info">
+              <div><span class="work-type">MEDICAL / CLINIC</span>
+                <h3>SAKURA-DENTAL-CLINIC</h3>
+              </div><span class="arrow">↗</span>
+            </div>
+          </a>
+        </article>
+        <article class="work-card" data-category="food" style="--accent:#e6b17b;--bg:#39291d">
+          <a href="https://ikinaridango.onrender.com" target="_blank" rel="noopener">
+            <div class="work-visual visual-dango"><span class="visual-label">いきなり<br>だんご</span><span
+                class="dango-shape"></span><span class="visual-caption">KUMAMOTO LOCAL SWEETS</span></div>
+            <div class="work-info">
+              <div><span class="work-type">FOOD / LOCAL BRAND</span>
+                <h3>ikinaridango</h3>
+              </div><span class="arrow">↗</span>
+            </div>
+          </a>
+        </article>
+        <article class="work-card" data-category="food" style="--accent:#f1c27e;--bg:#34231d">
+          <a href="https://ra-men-82yw.onrender.com" target="_blank" rel="noopener">
+            <div class="work-visual visual-ramen"><span class="visual-label">らーめん<br>探訪</span><span
+                class="ramen-bowl"></span><span class="visual-caption">JAPAN RAMEN GUIDE</span></div>
+            <div class="work-info">
+              <div><span class="work-type">FOOD / PORTAL</span>
+                <h3>ra-men</h3>
+              </div><span class="arrow">↗</span>
+            </div>
+          </a>
+        </article>
+        <article class="work-card" data-category="food" style="--accent:#e7a0a8;--bg:#351d28">
+          <a href="https://la-table-rouge.onrender.com" target="_blank" rel="noopener">
+            <div class="work-visual visual-table"><span class="visual-label">LA TABLE<br>ROUGE</span><span
+                class="wine-glass"></span><span class="visual-caption">A TASTE OF ELEGANCE</span></div>
+            <div class="work-info">
+              <div><span class="work-type">FOOD / RESTAURANT</span>
+                <h3>LA-TABLE-ROUGE</h3>
+              </div><span class="arrow">↗</span>
+            </div>
+          </a>
+        </article>
+        <article class="work-card" data-category="brand" style="--accent:#d8d2c4;--bg:#292922">
+          <a href="https://muku-j67t.onrender.com" target="_blank" rel="noopener">
+            <div class="work-visual visual-muku"><span class="work-muku">muku</span><span class="muku-line"></span><span
+                class="visual-caption">SIMPLE / NATURAL / LIFE</span></div>
+            <div class="work-info">
+              <div><span class="work-type">BRAND / LIFESTYLE</span>
+                <h3>muku</h3>
+              </div><span class="arrow">↗</span>
+            </div>
+          </a>
+        </article>
+        <article class="work-card" data-category="food" style="--accent:#e9c18e;--bg:#30251d">
+          <a href="https://pan-8xds.onrender.com" target="_blank" rel="noopener">
+            <div class="work-visual visual-pan"><span class="visual-label">パン工房<br>こもれび</span><span
+                class="pan-sun"></span><span class="visual-caption">BAKED WITH WARMTH</span></div>
+            <div class="work-info">
+              <div><span class="work-type">FOOD / BAKERY</span>
+                <h3>pan</h3>
+              </div><span class="arrow">↗</span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing" id="contact">
+      <div class="section-kicker">03 / THANK YOU</div>
+      <p class="closing-small">THANK YOU FOR VIEWING</p>
+      <h2>Let's make<br><em>something good.</em></h2>
+      <p>ご覧いただき、ありがとうございました。</p>
+      <a class="back-top" href="#top">BACK TO TOP <span>↑</span></a>
+    </section>
+  </main>
+  <footer><a class="logo" href="#top">M<span>.</span> PORTFOLIO</a><small>© 2026 WEB DESIGN PORTFOLIO</small><small>MADE
+      WITH CREATIVITY.</small></footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
